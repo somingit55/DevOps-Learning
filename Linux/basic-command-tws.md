@@ -106,5 +106,9 @@
 
 #### wc (Word Count)
 - Counts lines, words and characters in a file.
+- It can be use in multiple files. 
 - Ex- wc notes.txt
-
+- 20  60 271 notes.txt
+- **20** - no of lines
+- **60** - no of words
+- **271** - no of bytes
