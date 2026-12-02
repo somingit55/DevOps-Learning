@@ -90,4 +90,5 @@
 - Set Title Name & Description & click on Create Pull Request
 - Click on Merge Pull Request & Confirm Merge Request
 - Switching branch into main
+- git switch main 
 - git pull origin main
