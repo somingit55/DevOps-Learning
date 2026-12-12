@@ -1,0 +1,23 @@
+pipeline {
+    agent {label 'vinod'}
+
+    stages {
+        stage('Hello') {
+            steps {
+                echo 'Hello Dosto'
+            }
+        }
+
+        stage('Create Folder') {
+            steps {
+                sh "mkdir -p devops"
+            }
+        }
+
+        stage ('Bye End of Pipeline') {
+            steps {
+                echo 'Bye Dosto'
+            }
+        }
+    }
+}
