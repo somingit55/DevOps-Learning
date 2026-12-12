@@ -51,3 +51,6 @@ Docker Networking allows containers to communicate with each other and with exte
 
 #### Docker Hub
 - Docker Hub is a cloud-based container registry service provided by Docker that allows users to store, share, and download Docker images.
+
+#### PAT (Personal Access Token): 
+- A Personal Access Token is a secure authentication token used instead of a password to access services like Docker Hub, allowing users to authenticate and perform authorized operations.
