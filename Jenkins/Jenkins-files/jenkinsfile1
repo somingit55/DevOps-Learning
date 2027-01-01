@@ -1,0 +1,35 @@
+pipeline {
+
+    agent {label 'vinod'}
+
+    stages {
+        stage('Code') {
+            steps {
+                echo "This is cloning the code"
+                git url: "https://github.com/somingit55/django-notes-app.git",  branch: main
+                echo "Clode Clone Successful" 
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo "This is building the code"
+                
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo "This is testing the code"
+                
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo "This is deploying the code"
+                
+            }
+        }
+    }
+}
